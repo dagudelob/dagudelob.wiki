@@ -1,4 +1,4 @@
-Welcome to the dagudelob wiki!
+Welcome to the Dagudelob wiki!
 
 
 # ¡Bienvenido a la wiki!
